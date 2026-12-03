@@ -2,7 +2,7 @@
 
 **Trabajo 2 – Desempeño de Sistemas (INFB8091) – UTEM, Semestre 2 2026**
 
-**Integrantes:** COMPLETAR · **Profesor:** Javier Aranda Bellenger
+**Integrantes:** Álvaro Arellano, Neil Jara, Gabriel Durán e Ian Torrealba · **Profesor:** Javier Aranda Bellenger
 
 Modelamos un servicio técnico de celulares en Santiago como una red de colas de tres estaciones,
 lo simulamos con la biblioteca **CIW** de Python, buscamos la demanda máxima que aguanta y
