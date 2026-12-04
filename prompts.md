@@ -169,6 +169,98 @@ confianza del 95%.
 
 ---
 
+## Sesión 6 – fecha no registrada: preparación y desarrollo del caso base
+
+### Prompt 1 – Interpretar el enunciado (resumido)
+> Explica qué pide el Trabajo 2 y cómo podemos abordarlo.
+
+**Qué hizo la IA:** resumió los requisitos y explicó qué características evitan que el modelo se
+resuelva fácilmente con fórmulas.
+
+**Qué decidimos:** elegir un problema con servicios no exponenciales y retrabajo.
+
+### Prompt 2 – Plan de trabajo (resumido)
+> Divide el trabajo en ocho pasos concretos.
+
+**Qué hizo la IA:** ordenó el avance en problema, red, parámetros, economía, código, indicadores,
+prueba de carga y mejora.
+
+**Qué decidimos:** usar esos pasos para repartir y controlar el avance.
+
+### Prompt 3 – Ejemplo de clases (resumido)
+> Interpreta el ejemplo de la pizarra y explica cómo aplicarlo al trabajo.
+
+**Qué hizo la IA:** explicó la relación entre costos, tasa de llegada, servidores paralelos y flujos
+que vuelven o saltan etapas.
+
+**Qué decidimos:** usar la lógica del ejemplo sin repetir el mismo negocio.
+
+### Prompt 4 – Condiciones del problema (resumido)
+> Indica qué condiciones debe cumplir el problema antes de presentarlo al grupo.
+
+**Qué hizo la IA:** preparó una lista breve para comprobar la red, los servidores, el retrabajo y
+la justificación económica.
+
+**Qué decidimos:** modelar un servicio técnico de celulares con recepción, reparación y control.
+
+### Prompt 5 – Alcance y entregables (resumido)
+> Organiza la sesión y confirma cuáles son los entregables.
+
+**Qué hizo la IA:** priorizó los primeros cinco pasos e identificó el repositorio, los prompts y la
+presentación como entregables.
+
+**Qué decidimos:** documentar el avance principal en el README.
+
+### Prompt 6 – Parámetros y economía (resumido)
+> Busca referencias de precios y sueldos en Chile para justificar el modelo.
+
+**Qué hizo la IA:** reunió valores de reparaciones y sueldos, y propuso parámetros iniciales para
+los costos, las llegadas y los tiempos de servicio.
+
+**Qué decidimos:** usar $60.000 por reparación, margen de $33.000 y λ = 1,5 clientes/h.
+
+### Prompt 7 – Verificar los cálculos (resumido)
+> Revisa los cálculos e identifica los supuestos que debemos defender.
+
+**Qué hizo la IA:** recalculó las medias, ocupaciones y costos. Corrigió el mes a 26 días e indicó
+qué valores no tenían una fuente directa.
+
+**Qué decidimos:** usar 234 horas mensuales, λ mínimo de 0,70 clientes/h y declarar los supuestos.
+
+### Prompt 8 – Código del caso base (resumido)
+> Ayuda a implementar el caso base en CIW y estima el trabajo restante.
+
+**Qué hizo la IA:** estructuró la red, las 30 réplicas y el cálculo de W, Wq, L, Lq, ρ e intervalos
+de confianza.
+
+**Qué decidimos:** usar el script como base para los pasos siguientes y dejar las preguntas de
+defensa fuera del README.
+
+### Prompt 9 – Errores de ejecución (resumido)
+> Revisa el error del script y el problema de importación de CIW.
+
+**Qué hizo la IA:** detectó código duplicado y un intérprete distinto entre VS Code y la terminal.
+
+**Qué decidimos:** limpiar el archivo y seleccionar el entorno correcto de Python.
+
+### Prompt 10 – Analizar el caso base (resumido)
+> Compara los resultados del caso base con los cálculos teóricos.
+
+**Qué hizo la IA:** comprobó los valores de utilización y tiempo de reparación, y explicó las
+diferencias producidas por el inicio y cierre de la jornada.
+
+**Qué decidimos:** explicar el efecto del horizonte terminal al interpretar los resultados.
+
+### Prompt 11 – Documento de avance (resumido)
+> Ordena el avance, el código y las tareas pendientes en un documento breve.
+
+**Qué hizo la IA:** organizó el problema, la red, los parámetros, la economía, los resultados y los
+pendientes en `avance_trabajo2.md`.
+
+**Qué decidimos:** compartir ese documento con el grupo como base de coordinación.
+
+---
+
 ## Pasos 1 a 6 y otras sesiones
 
 Los prompts marcados como reconstruidos se redactaron de forma breve a partir de las tareas del
