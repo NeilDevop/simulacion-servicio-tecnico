@@ -61,3 +61,143 @@ Request a `main`.
 **Revisión del grupo:** pendiente. Verificar los supuestos marcados como SUPUESTO (sueldo de media
 jornada, retrabajo 3% sin costo) y los criterios del límite de operación (≥ 70% entregado el mismo
 día, pendientes que no crecen).
+
+---
+
+## Sesión 2 – 02 y 03-12-2026 (Neil): revisión, correcciones e informe
+
+### Prompt 1 – Revisión con la rúbrica (resumido)
+> Revisa el repositorio y el informe según la rúbrica del Trabajo 2.
+
+**Qué hizo la IA:** comparó los entregables con cada punto de la rúbrica. También ejecutó el código
+en copias limpias y comprobó que los CSV se podían reproducir.
+
+**Qué decidimos:** corregir los problemas técnicos antes de entregar. Dejamos pendiente confirmar
+si los $60.000 incluían IVA.
+
+### Prompt 2 – Validación técnica (resumido)
+> Valida a fondo el código, los valores y su relación con el informe.
+
+**Qué hizo la IA:** encontró errores en el turno de media jornada y en los cálculos de W, L y Lq.
+Además, detectó conclusiones que no estaban respaldadas por los resultados.
+
+**Qué decidimos:** corregir el modelo, regenerar los resultados y revisar nuevamente todas las
+cifras del informe.
+
+### Prompt 3 – Comprobación final (resumido)
+> Comprueba si las correcciones dejan el trabajo listo para la rúbrica.
+
+**Qué hizo la IA:** volvió a ejecutar los scripts con CIW 3.2.7 y Python 3.11 y 3.13. Confirmó que
+el código corregido reproduce los resultados y preparó el archivo `etapas.py`.
+
+**Qué decidimos:** usar los resultados corregidos y presentar al grupo los puntos que aún requerían
+una decisión.
+
+### Prompt 4 – Pull request (resumido)
+> Sube las correcciones como un pull request al repositorio de Álvaro.
+
+**Qué hizo la IA:** creó el pull request #6 desde el fork de Neil con seis commits separados por
+tipo de cambio.
+
+**Qué decidimos:** enviar las correcciones para revisión de Álvaro, sin fusionarlas directamente.
+
+### Prompt 5 – Actualización del informe (resumido)
+> Actualiza el informe y verifica que coincida con el repositorio.
+
+**Qué hizo la IA:** corrigió textos, tablas y figuras en Google Docs. Luego comparó las cifras del
+documento con las del README actualizado.
+
+**Qué decidimos:** mantener el informe y el repositorio alineados antes de compartirlos con el grupo.
+
+---
+
+## Sesión 3 – 03-12-2026 (Neil): presentación y defensa
+
+### Prompt 1 – Crear la presentación (resumido)
+> Crea una presentación clara, bonita y alineada con el informe y la rúbrica.
+
+**Qué hizo la IA:** preparó 27 diapositivas con la identidad visual de la UTEM. Incluyó notas para
+la exposición y relacionó cada parte con la rúbrica.
+
+**Qué decidimos:** usar el informe corregido como fuente única para las cifras y conclusiones.
+
+### Prompt 2 – Exportar el archivo (resumido)
+> Deja la presentación lista para descargar en PDF.
+
+**Qué hizo la IA:** exportó la presentación y verificó que las diapositivas se vieran completas.
+También comprobó que el orden siguiera el desarrollo del trabajo.
+
+**Qué decidimos:** usar el PDF como respaldo para la defensa.
+
+### Prompt 3 – Revisar la defensa (resumido)
+> Revisa la duración y dime qué falta para la defensa.
+
+**Qué hizo la IA:** estimó una duración de 24 minutos y propuso acortar el guion. Además, preparó
+una lista de preguntas y temas que el grupo debía dominar.
+
+**Qué decidimos:** reducir la explicación para dejar tiempo a las preguntas del profesor.
+
+---
+
+## Sesión 4 – 28-11-2026 (Gabriel): problema, red y parámetros
+
+### Prompt 1 – Definir el problema (reconstruido)
+> Describe el problema real del servicio técnico y el objetivo de la simulación.
+
+**Qué hizo la IA:** redactó una descripción breve del servicio y de la acumulación de equipos en
+horas de alta demanda.
+
+**Qué decidimos:** simular el equipo que deja cada cliente y medir cuántos técnicos se necesitan.
+
+### Prompt 2 – Diseñar la red de colas (reconstruido)
+> Modela recepción, reparación y control como una red de colas.
+
+**Qué hizo la IA:** propuso tres estaciones en serie, tres técnicos en reparación y un retorno desde
+control cuando una reparación falla.
+
+**Qué decidimos:** usar la ruta recepción → reparación → control, con salida de equipos no reparables
+y retrabajo desde control.
+
+### Prompt 3 – Justificar los parámetros (reconstruido)
+> Propón valores simples para λ, μ y T, y justifica cada uno.
+
+**Qué hizo la IA:** organizó las tasas de llegada, los tiempos de servicio y la jornada de nueve
+horas en una tabla.
+
+**Qué decidimos:** usar λ = 1,5 clientes/h, tiempos triangulares o uniformes y T = 540 minutos.
+
+---
+
+## Sesión 5 – 28 y 29-11-2026 (Ian): economía, implementación y caso base
+
+### Prompt 1 – Modelo económico (reconstruido)
+> Calcula los costos, la utilidad y el punto de equilibrio del servicio técnico.
+
+**Qué hizo la IA:** ordenó los sueldos, el arriendo, los gastos y el margen por reparación. Luego
+calculó la demanda mínima para cubrir los costos.
+
+**Qué decidimos:** trabajar con un margen de $33.000 por reparación y un costo mensual de $4.550.000.
+
+### Prompt 2 – Implementar en CIW (reconstruido)
+> Crea en Python y CIW la red de colas definida por el grupo.
+
+**Qué hizo la IA:** construyó las distribuciones, los servidores y la matriz de ruteo. También dejó
+semillas fijas para repetir la simulación.
+
+**Qué decidimos:** usar CIW 3.2.7 y separar la creación de la red del cálculo de resultados.
+
+### Prompt 3 – Simular el caso base (reconstruido)
+> Simula 30 réplicas y resume W, Wq, L, Lq y utilización.
+
+**Qué hizo la IA:** ejecutó el caso base y resumió los indicadores con su media e intervalo de
+confianza del 95%.
+
+**Qué decidimos:** usar estos resultados como referencia para la prueba de carga y las mejoras.
+
+---
+
+## Pasos 1 a 6 y otras sesiones
+
+Los prompts de Gabriel e Ian se reconstruyeron de forma breve a partir de las tareas del proyecto.
+Cada integrante debe reemplazarlos si conserva el texto original de sus conversaciones con la IA.
+Si alguna parte se hizo sin IA, debe indicarse expresamente en esta sección.
