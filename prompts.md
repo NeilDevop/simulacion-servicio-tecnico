@@ -64,78 +64,51 @@ día, pendientes que no crecen).
 
 ---
 
-## Sesión 2 – 02 y 03-12-2026 (Neil): revisión, correcciones e informe
+## Sesión 2 – 02 y 03-12-2026 (Neil): correcciones puntuales e informe
 
-### Prompt 1 – Revisión con la rúbrica (resumido)
-> Revisa el repositorio y el informe según la rúbrica del Trabajo 2.
+### Prompt 1 – Turno de media jornada (resumido)
+> Revisa si el cambio de turno agrega técnicos de más en la simulación.
 
-**Qué hizo la IA:** comparó los entregables con cada punto de la rúbrica. También ejecutó el código
-en copias limpias y comprobó que los CSV se podían reproducir.
+**Qué hizo la IA:** comprobó que CIW mantenía técnicos ocupados mientras iniciaba el turno nuevo,
+lo que aumentaba la capacidad de forma incorrecta.
 
-**Qué decidimos:** corregir los problemas técnicos antes de entregar. Dejamos pendiente confirmar
-si los $60.000 incluían IVA.
+**Qué decidimos:** usar `preemption="resume"` y actualizar solo los resultados afectados.
 
-### Prompt 2 – Validación técnica (resumido)
-> Valida a fondo el código, los valores y su relación con el informe.
+### Prompt 2 – Cálculo de indicadores (resumido)
+> Comprueba los cálculos de W del sistema, L y Lq.
 
-**Qué hizo la IA:** encontró errores en el turno de media jornada y en los cálculos de W, L y Lq.
-Además, detectó conclusiones que no estaban respaldadas por los resultados.
+**Qué hizo la IA:** revisó las fórmulas y detectó que algunos equipos pendientes alteraban los
+promedios del caso base.
 
-**Qué decidimos:** corregir el modelo, regenerar los resultados y revisar nuevamente todas las
-cifras del informe.
+**Qué decidimos:** calcular W con equipos que salieron y L y Lq como promedios en el tiempo.
 
-### Prompt 3 – Comprobación final (resumido)
-> Comprueba si las correcciones dejan el trabajo listo para la rúbrica.
+### Prompt 3 – Coherencia del informe (resumido)
+> Verifica que las tablas y conclusiones usen los resultados corregidos.
 
-**Qué hizo la IA:** volvió a ejecutar los scripts con CIW 3.2.7 y Python 3.11 y 3.13. Confirmó que
-el código corregido reproduce los resultados y preparó el archivo `etapas.py`.
+**Qué hizo la IA:** comparó las cifras principales del informe con los CSV y señaló las diferencias
+relacionadas con las correcciones.
 
-**Qué decidimos:** usar los resultados corregidos y presentar al grupo los puntos que aún requerían
-una decisión.
-
-### Prompt 4 – Pull request (resumido)
-> Sube las correcciones como un pull request al repositorio de Álvaro.
-
-**Qué hizo la IA:** creó el pull request #6 desde el fork de Neil con seis commits separados por
-tipo de cambio.
-
-**Qué decidimos:** enviar las correcciones para revisión de Álvaro, sin fusionarlas directamente.
-
-### Prompt 5 – Actualización del informe (resumido)
-> Actualiza el informe y verifica que coincida con el repositorio.
-
-**Qué hizo la IA:** corrigió textos, tablas y figuras en Google Docs. Luego comparó las cifras del
-documento con las del README actualizado.
-
-**Qué decidimos:** mantener el informe y el repositorio alineados antes de compartirlos con el grupo.
+**Qué decidimos:** cambiar únicamente las cifras y conclusiones inconsistentes y enviarlas al grupo
+mediante el pull request #6.
 
 ---
 
-## Sesión 3 – 03-12-2026 (Neil): presentación y defensa
+## Sesión 3 – 03-12-2026 (Neil): revisión de la presentación
 
-### Prompt 1 – Crear la presentación (resumido)
-> Crea una presentación clara, bonita y alineada con el informe y la rúbrica.
+### Prompt 1 – Validar cifras (resumido)
+> Comprueba que las cifras de la presentación coincidan con el informe.
 
-**Qué hizo la IA:** preparó 27 diapositivas con la identidad visual de la UTEM. Incluyó notas para
-la exposición y relacionó cada parte con la rúbrica.
+**Qué hizo la IA:** comparó los valores principales de las tablas y gráficos con los resultados
+corregidos.
 
-**Qué decidimos:** usar el informe corregido como fuente única para las cifras y conclusiones.
+**Qué decidimos:** ajustar solo las diapositivas que tenían cifras desactualizadas.
 
-### Prompt 2 – Exportar el archivo (resumido)
-> Deja la presentación lista para descargar en PDF.
+### Prompt 2 – Duración de la defensa (resumido)
+> Calcula la duración del guion y señala qué partes se pueden acortar.
 
-**Qué hizo la IA:** exportó la presentación y verificó que las diapositivas se vieran completas.
-También comprobó que el orden siguiera el desarrollo del trabajo.
+**Qué hizo la IA:** estimó una duración cercana a 24 minutos e identificó explicaciones repetidas.
 
-**Qué decidimos:** usar el PDF como respaldo para la defensa.
-
-### Prompt 3 – Revisar la defensa (resumido)
-> Revisa la duración y dime qué falta para la defensa.
-
-**Qué hizo la IA:** estimó una duración de 24 minutos y propuso acortar el guion. Además, preparó
-una lista de preguntas y temas que el grupo debía dominar.
-
-**Qué decidimos:** reducir la explicación para dejar tiempo a las preguntas del profesor.
+**Qué decidimos:** resumir esas partes para dejar tiempo a las preguntas del profesor.
 
 ---
 
