@@ -10,7 +10,7 @@ terminal para correr el código.
 
 ---
 
-## Sesión 1 – 29-11-2026 (Álvaro): revisión del avance, prueba de carga, mejoras e informe
+## Sesión 1 – 29-11-2026: revisión del avance, prueba de carga, mejoras e informe
 
 ### Prompt 1 – Revisión del avance y ruta de trabajo
 > tengo que resolver el siguiente trabajo, tienes las clases en la carpeta de contexto que te di,
@@ -64,7 +64,7 @@ día, pendientes que no crecen).
 
 ---
 
-## Sesión 2 – 02 y 03-12-2026 (Neil): correcciones puntuales e informe
+## Sesión 2 – 02 y 03-12-2026: correcciones puntuales e informe
 
 ### Prompt 1 – Turno de media jornada (resumido)
 > Revisa si el cambio de turno agrega técnicos de más en la simulación.
@@ -93,7 +93,7 @@ mediante el pull request #6.
 
 ---
 
-## Sesión 3 – 03-12-2026 (Neil): revisión de la presentación
+## Sesión 3 – 03-12-2026: revisión de la presentación
 
 ### Prompt 1 – Validar cifras (resumido)
 > Comprueba que las cifras de la presentación coincidan con el informe.
@@ -112,7 +112,7 @@ corregidos.
 
 ---
 
-## Sesión 4 – 28-11-2026 (Gabriel): problema, red y parámetros
+## Sesión 4 – 28-11-2026: problema, red y parámetros
 
 ### Prompt 1 – Definir el problema (reconstruido)
 > Describe el problema real del servicio técnico y el objetivo de la simulación.
@@ -141,7 +141,7 @@ horas en una tabla.
 
 ---
 
-## Sesión 5 – 28 y 29-11-2026 (Ian): economía, implementación y caso base
+## Sesión 5 – 28 y 29-11-2026: economía, implementación y caso base
 
 ### Prompt 1 – Modelo económico (reconstruido)
 > Calcula los costos, la utilidad y el punto de equilibrio del servicio técnico.
@@ -171,6 +171,6 @@ confianza del 95%.
 
 ## Pasos 1 a 6 y otras sesiones
 
-Los prompts de Gabriel e Ian se reconstruyeron de forma breve a partir de las tareas del proyecto.
-Cada integrante debe reemplazarlos si conserva el texto original de sus conversaciones con la IA.
+Los prompts marcados como reconstruidos se redactaron de forma breve a partir de las tareas del
+proyecto. Deben reemplazarse si se conserva el texto original de las conversaciones con la IA.
 Si alguna parte se hizo sin IA, debe indicarse expresamente en esta sección.
